@@ -1,4 +1,3 @@
-README.txt
 # My Runpod Utils
 
 To be able to quickly connect and get started on a new Runpod.
